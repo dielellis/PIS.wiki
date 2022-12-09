@@ -10,4 +10,5 @@
 <b><h3>Диаграмма ролей</h3>
 ![image](https://user-images.githubusercontent.com/91370432/206652154-a1d7a729-a3e2-4c04-b62c-a1bdb18db435.png)
 <b><h3>Диаграмма модуля</h3>
+![image](https://user-images.githubusercontent.com/91370432/206653089-caaa0ed0-06b0-4b40-94b4-19922ac82e4b.png)
 <b><h2>Лабораторная №7. Описание процесса в формате UML (Sequence)</h2>

@@ -6,6 +6,8 @@
 ![image](https://user-images.githubusercontent.com/91370432/206647523-c44347c4-1d12-4ffe-8b18-c72044aef66b.png)
 <b><h2>Лабораторная №6. Разработка UML Class.</h2>
 <b><h3>Диаграмма потоков</h3>
+![image](https://user-images.githubusercontent.com/91370432/206651205-a8685393-fd33-463d-92d7-3d5e8f844845.png)
+
 <b><h3>Диаграмма ролей</h3>
 <b><h3>Диаграмма модуля</h3>
 <b><h2>Лабораторная №7. Описание процесса в формате UML (Sequence)</h2>

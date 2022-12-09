@@ -12,3 +12,4 @@
 <b><h3>Диаграмма модуля</h3>
 ![image](https://user-images.githubusercontent.com/91370432/206653089-caaa0ed0-06b0-4b40-94b4-19922ac82e4b.png)
 <b><h2>Лабораторная №7. Описание процесса в формате UML (Sequence)</h2>
+![image](https://user-images.githubusercontent.com/91370432/206656951-f27d1144-397f-45d9-b4c9-bc2afff3503d.png)
